@@ -409,30 +409,32 @@ footer{border-top:1px solid var(--border);padding:48px 0;text-align:center;font-
       <div class="project-card reveal d3">
         <div class="project-terminal">
           <div class="pt-dots"><span></span><span></span><span></span></div>
-          <div class="pt-line"><span class="pt-p">$</span> personal library &amp; reading tracker</div>
-          <div class="pt-line"><span class="pt-k">books</span>   add · view · search · remove</div>
-          <div class="pt-line"><span class="pt-k">filter</span>  <span class="pt-v">To-read</span> | <span class="pt-v">Reading</span> | <span class="pt-v">Finished</span></div>
-          <div class="pt-line"><span class="pt-k">stats</span>   total · finished this month · favorite genre</div>
-          <div class="project-live-badge">● CLI</div>
+          <div class="pt-line"><span class="pt-p">$</span> python server.py</div>
+          <div class="pt-line"><span class="pt-k">GET</span>    /products?sort=<span class="pt-v">-price</span></div>
+          <div class="pt-line"><span class="pt-k">POST</span>   /orders/1/items <span class="pt-v">→ 201 Created</span></div>
+          <div class="pt-line"><span class="pt-k">GET</span>    /health <span class="pt-v">→ {"status": "ok"}</span></div>
+          <div class="project-live-badge">● API</div>
         </div>
         <div class="project-body">
           <div class="project-header">
-            <div class="project-name">📚 Library Reading Tracker</div>
-            <div class="project-period">Nov 2026</div>
+            <div class="project-name">🛒 ShopEasy API</div>
+            <div class="project-period">Dec 2026</div>
           </div>
-          <div class="project-subtitle">Personal Library &amp; Reading Tracker — Command-line App</div>
-          <p class="project-desc">A command-line app to manage a personal book library: add, view, search and remove books, filter by status (To-read, Reading, Finished) or genre, track the current page, and record finish dates automatically. Includes reading statistics (total books, books finished this month, favorite genre) and logging. Built with OOP, JSON storage, exception handling and type hints, following PEP8 with a clean project structure and a separate test folder.</p>
+          <div class="project-subtitle">REST API for an Online Shop — Python &amp; PostgreSQL</div>
+          <p class="project-desc">A REST API for a small online shop, built with plain Python (http.server) and PostgreSQL, with no web framework: routing, validation and JSON handling are written from scratch. Manages products, customers, orders and order items with full CRUD, filtering and sorting, calculated order totals, and consistent JSON error responses with proper HTTP status codes. Follows a Model / View / Controller structure and includes a test client that covers every endpoint (61 checks passing).</p>
           <div class="project-tags">
-            <span class="ptag">Python</span><span class="ptag">OOP</span>
-            <span class="ptag">JSON</span><span class="ptag">Logging</span><span class="ptag">CLI</span>
+            <span class="ptag">Python</span><span class="ptag">PostgreSQL</span>
+            <span class="ptag">psycopg2</span><span class="ptag">REST API</span><span class="ptag">MVC</span>
           </div>
           <div class="project-install">
-            <div><span class="pi-p">$</span> <span class="pi-c">git clone https://github.com/Supebro36/library_managment_cli_sup</span></div>
-            <div><span class="pi-p">$</span> <span class="pi-c">cd library_managment_cli_sup</span></div>
+            <div><span class="pi-p">$</span> <span class="pi-c">git clone https://github.com/Supebro36/shopeasy-api</span></div>
+            <div><span class="pi-p">$</span> <span class="pi-c">cd shopeasy-api</span></div>
+            <div><span class="pi-p">$</span> <span class="pi-c">python -m venv venv</span></div>
             <div><span class="pi-p">$</span> <span class="pi-c">pip install -r requirements.txt</span></div>
+            <div><span class="pi-p">$</span> <span class="pi-c">python server.py</span></div>
           </div>
           <div class="project-actions">
-            <a href="https://github.com/Supebro36/library_managment_cli_sup" target="_blank" class="btn btn-primary" style="font-size:11px;padding:10px 18px">GitHub ↗</a>
+            <a href="https://github.com/Supebro36/shopeasy-api" target="_blank" class="btn btn-primary" style="font-size:11px;padding:10px 18px">GitHub ↗</a>
           </div>
         </div>
       </div>
