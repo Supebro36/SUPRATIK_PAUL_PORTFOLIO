@@ -1,7 +1,4 @@
 # SUPRATIK_PAUL_PORTFOLIO
 
 
-
-
-
-
+Link :- https://supebro36.github.io/SUPRATIK_PAUL_PORTFOLIO/
