@@ -145,6 +145,16 @@ section{padding:90px 0}
 .project-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 .ptag{font-family:"DM Mono",monospace;font-size:10px;padding:4px 10px;background:rgba(56,189,248,.07);border:1px solid rgba(56,189,248,.18);border-radius:3px;color:var(--accent2);letter-spacing:.04em}
 .project-actions{display:flex;gap:10px;margin-top:20px}
+.project-terminal{position:relative;height:220px;background:linear-gradient(160deg,#0a0a16,#0d0d1a);border-bottom:1px solid var(--border);padding:18px 24px;font-family:"DM Mono",monospace;font-size:12px;line-height:1.9;color:var(--muted);overflow:hidden}
+.pt-dots{display:flex;gap:7px;margin-bottom:14px}
+.pt-dots span{width:10px;height:10px;border-radius:50%;background:var(--border)}
+.pt-dots span:nth-child(1){background:#f472b6}.pt-dots span:nth-child(2){background:#fbbf24}.pt-dots span:nth-child(3){background:var(--green)}
+.pt-line .pt-p{color:var(--green)}
+.pt-line .pt-k{color:var(--accent)}
+.pt-line .pt-v{color:var(--accent2)}
+.project-install{margin-top:18px;padding:14px 18px;background:var(--bg);border:1px solid var(--border);border-radius:8px;font-family:"DM Mono",monospace;font-size:11px;line-height:1.9;color:var(--muted);overflow-x:auto;white-space:nowrap}
+.project-install .pi-p{color:var(--green)}
+.project-install .pi-c{color:var(--text)}
 
 /* EDUCATION */
 .edu-timeline{position:relative;padding-left:32px}
@@ -295,9 +305,9 @@ footer{border-top:1px solid var(--border);padding:48px 0;text-align:center;font-
       <div class="about-stats reveal d2">
         <div class="astat" style="grid-column:1/-1;margin-bottom:0">
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
-            <div class="astat"><div class="astat-num" data-target="2">0</div><div class="astat-label">Projects</div></div>
+            <div class="astat"><div class="astat-num" data-target="3">0</div><div class="astat-label">Projects</div></div>
             <div class="astat"><div class="astat-num" data-target="5">0</div><div class="astat-label">Certifications</div></div>
-            <div class="astat"><div class="astat-num" data-target="15">0</div><div class="astat-label">Technologies</div></div>
+            <div class="astat"><div class="astat-num" data-target="12">0</div><div class="astat-label">Technologies</div></div>
             <div class="astat"><div class="astat-num" data-target="3">0</div><div class="astat-label">Languages Spoken</div></div>
           </div>
         </div>
@@ -314,25 +324,25 @@ footer{border-top:1px solid var(--border);padding:48px 0;text-align:center;font-
         <div class="skill-cat-title">Frontend</div>
         <div class="skill-list">
           <span class="skill-pill">HTML5</span><span class="skill-pill">CSS3</span>
-          <span class="skill-pill">JavaScript</span><span class="skill-pill">PHP</span>
+          <span class="skill-pill">JavaScript</span>
         </div>
       </div>
       <div class="skill-cat">
         <div class="skill-cat-title">Backend</div>
         <div class="skill-list">
           <span class="skill-pill">Python</span><span class="skill-pill">Java</span>
-          <span class="skill-pill">Flask</span><span class="skill-pill">Node.js</span>
+          <span class="skill-pill">Flask</span>
           <span class="skill-pill">REST API</span><span class="skill-pill">C</span>
         </div>
       </div>
       <div class="skill-cat">
         <div class="skill-cat-title">Database</div>
         <div class="skill-list">
-          <span class="skill-pill">MongoDB</span><span class="skill-pill">MySQL</span>
+          <span class="skill-pill">PostgreSQL</span>
         </div>
       </div>
       <div class="skill-cat">
-        <div class="skill-cat-title">Tools & Cloud</div>
+        <div class="skill-cat-title">Other Technologies</div>
         <div class="skill-list">
           <span class="skill-pill">AWS</span><span class="skill-pill">GitHub</span>
           <span class="skill-pill">Data Structures</span>
@@ -395,6 +405,38 @@ footer{border-top:1px solid var(--border);padding:48px 0;text-align:center;font-
         </div>
       </div>
 
+
+      <div class="project-card reveal d3">
+        <div class="project-terminal">
+          <div class="pt-dots"><span></span><span></span><span></span></div>
+          <div class="pt-line"><span class="pt-p">$</span> personal library &amp; reading tracker</div>
+          <div class="pt-line"><span class="pt-k">books</span>   add · view · search · remove</div>
+          <div class="pt-line"><span class="pt-k">filter</span>  <span class="pt-v">To-read</span> | <span class="pt-v">Reading</span> | <span class="pt-v">Finished</span></div>
+          <div class="pt-line"><span class="pt-k">stats</span>   total · finished this month · favorite genre</div>
+          <div class="project-live-badge">● CLI</div>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div class="project-name">📚 Library Reading Tracker</div>
+            <div class="project-period">Nov 2026</div>
+          </div>
+          <div class="project-subtitle">Personal Library &amp; Reading Tracker — Command-line App</div>
+          <p class="project-desc">A command-line app to manage a personal book library: add, view, search and remove books, filter by status (To-read, Reading, Finished) or genre, track the current page, and record finish dates automatically. Includes reading statistics (total books, books finished this month, favorite genre) and logging. Built with OOP, JSON storage, exception handling and type hints, following PEP8 with a clean project structure and a separate test folder.</p>
+          <div class="project-tags">
+            <span class="ptag">Python</span><span class="ptag">OOP</span>
+            <span class="ptag">JSON</span><span class="ptag">Logging</span><span class="ptag">CLI</span>
+          </div>
+          <div class="project-install">
+            <div><span class="pi-p">$</span> <span class="pi-c">git clone https://github.com/Supebro36/library_managment_cli_sup</span></div>
+            <div><span class="pi-p">$</span> <span class="pi-c">cd library_managment_cli_sup</span></div>
+            <div><span class="pi-p">$</span> <span class="pi-c">pip install -r requirements.txt</span></div>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Supebro36/library_managment_cli_sup" target="_blank" class="btn btn-primary" style="font-size:11px;padding:10px 18px">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -405,8 +447,16 @@ footer{border-top:1px solid var(--border);padding:48px 0;text-align:center;font-
     <div class="edu-timeline">
       <div class="edu-item reveal d1">
         <div class="edu-top">
+          <div class="edu-degree">Python Full Stack with Gen AI</div>
+          <div class="edu-period">Aug 2026 – Ongoing</div>
+        </div>
+        <div class="edu-school">WebSkitter Academy</div>
+        <div class="edu-grade">Currently pursuing</div>
+      </div>
+      <div class="edu-item reveal d2">
+        <div class="edu-top">
           <div class="edu-degree">B.Tech — Computer Science Engineering</div>
-          <div class="edu-period">Aug 2021 – Jul 2025</div>
+          <div class="edu-period">Sep 2021 – Jul 2025</div>
         </div>
         <div class="edu-school">Academy of Technology, MAKAUT</div>
         <div class="edu-grade">YGPA: 7.34</div>
@@ -466,7 +516,6 @@ footer{border-top:1px solid var(--border);padding:48px 0;text-align:center;font-
           <a href="mailto:supratikpaul36@gmail.com" class="clink"><span class="clink-icon">✉</span><span class="clink-text">supratikpaul36@gmail.com</span></a>
           <a href="https://linkedin.com/in/supratik-paul" target="_blank" class="clink"><span class="clink-icon">💼</span><span class="clink-text">linkedin.com/in/supratik-paul</span></a>
           <a href="https://github.com/Supebro36" target="_blank" class="clink"><span class="clink-icon">🐙</span><span class="clink-text">github.com/supratik-paul</span></a>
-          <span class="clink"><span class="clink-icon">📍</span><span class="clink-text">6/7/4 Golam Abbas Lane, Salkia, Howrah — 711106</span></span>
         </div>
       </div>
       <div class="contact-form reveal d2">
